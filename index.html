@@ -2,33 +2,38 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#eee9df">
-<title>ISF ANIME — آرشیو داستان‌ها</title>
+<meta name="theme-color" content="#090b13">
+<title>ISF ANIME | آرشیو انیمه</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<header class="header">
-<a class="logo" href="#home"><span class="logo-mark">い</span><span>ISF<span class="logo-light">/ANIME</span></span></a>
-<nav><a href="#catalog">آرشیو انیمه</a><a href="#plans">اشتراک</a></nav>
-<button class="login" id="loginBtn">ورود اعضا <b>↗</b></button>
+<header class="site-header">
+<a class="brand" href="#home"><span class="brand-icon">い</span><span>ISF <b>ANIME</b></span></a>
+<nav class="main-nav"><a class="selected" href="#home">خانه</a><a href="#catalog">لیست انیمه‌ها</a><a href="#plans">اشتراک</a></nav>
+<div class="header-actions"><label class="top-search"><span>⌕</span><input id="topSearch" placeholder="جست‌وجوی انیمه..."></label><button class="login-btn" id="loginBtn">ورود</button></div>
 </header>
-<main>
-<section class="hero" id="home">
-
-<div class="hero-title"><span class="small-title">ISF ANIME</span><h1>دنیای<br>انیمه<span class="red-dot">.</span></h1><p>آرشیو انیمه‌های محبوب</p></div>
-<div class="hero-art" aria-label="طرح گرافیکی انتزاعی"><div class="sun"></div><div class="slash slash-one"></div><div class="slash slash-two"></div><div class="kanji">物語</div><div class="art-caption">STORIES<br>BEYOND THE FRAME</div><div class="art-number">01</div></div>
-<div class="hero-bottom"><p>عنوان مورد علاقه‌ات را در آرشیو پیدا کن.</p><a class="discover" href="#catalog"><span>مشاهده آرشیو</span><b>↓</b></a></div>
+<main id="home">
+<section class="feature">
+<div class="feature-bg"></div><div class="feature-shade"></div>
+<div class="feature-content">
+<span class="feature-label"><i></i> پیشنهاد ISF ANIME</span>
+<h1>ماجراجویی بعدی<br>تو اینجاست</h1>
+<p>انیمه‌های مورد علاقه‌ات را کشف کن و به فهرست تماشایت اضافه کن.</p>
+<div class="feature-actions"><a href="#catalog" class="btn-main">دیدن آرشیو <b>←</b></a><a href="#catalog" class="btn-ghost">کاوش انیمه‌ها</a></div>
+<div class="feature-dots"><i class="on"></i><i></i><i></i><span>01 / 03</span></div>
+</div>
+<div class="feature-art"><div class="moon"></div><div class="mountain m1"></div><div class="mountain m2"></div><div class="figure">影</div><span class="art-label">ISF / FEATURED</span></div>
 </section>
-
-<section class="catalog" id="catalog"><div class="catalog-head"><div><span class="section-index">02 — THE COLLECTION</span><h2>قفسه‌ی<br>انتخاب‌ها<span class="red-dot">.</span></h2></div><div class="catalog-tools"><label for="search">دنبال چه جهانی می‌گردی؟</label><input id="search" type="search" placeholder="نام اثر را بنویس..."></div></div>
-<div class="filter-row"><span>مرتب‌سازی بر اساس حال‌وهوا</span><div class="filters"><button class="filter active" data-filter="همه">همه آثار</button><button class="filter" data-filter="اکشن">اکشن</button><button class="filter" data-filter="ماجراجویی">ماجراجویی</button><button class="filter" data-filter="فانتزی">فانتزی</button><button class="filter" data-filter="درام">درام</button></div></div>
-<div class="collection" id="animeGrid"></div><p class="legal">* عنوان‌ها و پوسترهای این نسخه نمونه‌اند. انتشار آثار واقعی فقط با مالکیت یا مجوز معتبر انجام می‌شود.</p>
+<section class="quick-stats"><span>آرشیو انیمه</span><b></b><span>دسته‌بندی ژانرها</span><b></b><span>جست‌وجوی سریع</span></section>
+<section class="content-section" id="catalog">
+<div class="section-heading"><div><span class="kicker">BROWSE</span><h2>همه انیمه‌ها</h2></div><div class="catalog-search"><span>⌕</span><input id="search" placeholder="نام انیمه را جست‌وجو کن"></div></div>
+<div class="genre-tabs"><button class="filter active" data-filter="همه">همه</button><button class="filter" data-filter="اکشن">اکشن</button><button class="filter" data-filter="ماجراجویی">ماجراجویی</button><button class="filter" data-filter="فانتزی">فانتزی</button><button class="filter" data-filter="درام">درام</button><button class="filter" data-filter="علمی‌تخیلی">علمی‌تخیلی</button></div>
+<div class="anime-grid" id="animeGrid"></div>
 </section>
-<section class="membership" id="plans"><div class="membership-copy"><span class="section-index">03 — YOUR ACCESS</span><h2>عضو این<br>جهان شو<span class="red-dot">.</span></h2><p>پلن مناسب خودت را انتخاب کن. پرداخت و فعال‌سازی اشتراک در نسخه فعلی هنوز نمایشی است.</p></div><div class="plans"><article class="plan"><span class="plan-no">A / ۳۰ روز</span><h3>ماهانه</h3><strong>۹۰٬۰۰۰ <small>تومان</small></strong><button class="plan-action subscribe" data-plan="ماهانه">انتخاب پلن ↗</button></article><article class="plan best"><span class="plan-no">B / ۹۰ روز · انتخاب پیشنهادی</span><h3>سه‌ماهه</h3><strong>۱۸۰٬۰۰۰ <small>تومان</small></strong><button class="plan-action subscribe" data-plan="سه‌ماهه">انتخاب پلن ↗</button></article><article class="plan"><span class="plan-no">C / ۱۸۰ روز</span><h3>شش‌ماهه</h3><strong>۷۰۰٬۰۰۰ <small>تومان</small></strong><button class="plan-action subscribe" data-plan="شش‌ماهه">انتخاب پلن ↗</button></article></div></section>
+<section class="membership" id="plans"><div><span class="kicker">ISF MEMBERSHIP</span><h2>با اشتراک،<br>بیشتر کشف کن.</h2><p>پلن مناسب خودت را انتخاب کن.</p></div><div class="plan-list"><article><div><small>۳۰ روز</small><h3>اشتراک ماهانه</h3></div><strong>۹۰٬۰۰۰ <small>تومان</small></strong><button class="subscribe" data-plan="ماهانه">انتخاب ←</button></article><article class="popular"><div><small>۹۰ روز · پیشنهاد ویژه</small><h3>اشتراک سه‌ماهه</h3></div><strong>۱۸۰٬۰۰۰ <small>تومان</small></strong><button class="subscribe" data-plan="سه‌ماهه">انتخاب ←</button></article><article><div><small>۱۸۰ روز</small><h3>اشتراک شش‌ماهه</h3></div><strong>۷۰۰٬۰۰۰ <small>تومان</small></strong><button class="subscribe" data-plan="شش‌ماهه">انتخاب ←</button></article></div><p class="plan-note">پرداخت آنلاین هنوز به سایت متصل نشده است؛ قیمت‌ها نمایشی‌اند.</p></section>
 </main>
-<footer><a class="logo" href="#home"><span class="logo-mark">い</span><span>ISF<span class="logo-light">/ANIME</span></span></a><span>یک آرشیو، هزار جهان.</span><span>© 2026</span></footer>
-<div class="modal hidden" id="modal"><div class="modal-box"><button class="close" id="closeModal">×</button><span class="section-index">MEMBER ACCESS</span><h2 id="modalTitle">ورود اعضا</h2><p>برای ورود، ایمیل حساب خود را وارد کن.</p><label for="email">ایمیل</label><input id="email" type="email" autocomplete="email"><div class="admin-note" id="adminNote">ایمیل مدیر پیش‌فرض این سایت تنظیم شده است.</div><button class="modal-submit" id="demoSubmit">ادامه <span>↗</span></button><small id="modalMsg"></small></div></div>
+<footer><a class="brand" href="#home"><span class="brand-icon">い</span><span>ISF <b>ANIME</b></span></a><span>© 2026 ISF ANIME</span><a href="#home">بازگشت به بالا ↑</a></footer>
+<div class="modal hidden" id="modal"><div class="modal-card"><button class="modal-close" id="closeModal">×</button><span class="kicker">ACCOUNT</span><h2 id="modalTitle">ورود به حساب</h2><p>ایمیل حساب خود را وارد کن.</p><label for="email">ایمیل</label><input id="email" type="email" autocomplete="email"><button class="modal-submit" id="demoSubmit">ادامه</button><small id="modalMsg"></small></div></div>
 <script src="app.js"></script></body></html>
